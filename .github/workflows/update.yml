@@ -3,8 +3,8 @@ name: Update Lyrics
 on:
   workflow_dispatch:
   schedule:
-    # Run at noon (GMT+8) every Monday, Wednesday, Friday, and Sunday.
-    - cron: "0 12 * * 0,1,3,5"
+    # Run at noon (GMT+8) every Monday.
+    - cron: "0 12 * * 1"
       timezone: "Asia/Shanghai"
 
 permissions:
